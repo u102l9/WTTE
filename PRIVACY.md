@@ -118,7 +118,7 @@
 
 如就本政策或个人信息处理提出查询、意见或行使上述权利，请通过以下方式联系发布者：
 
-**联系邮箱：`{{lcwlsb@foxmail.com}}`**
+**联系邮箱：`lcwlsb@foxmail.com`**
 
 发布者将在合理期限内予以答复。
 
@@ -230,7 +230,7 @@ This Policy is established in accordance with applicable personal information pr
 
 For enquiries, comments, or the exercise of the rights described above, please contact the publisher at:
 
-**Contact email: `{{lcwlsb@foxmail.com}}`**
+**Contact email: `lcwlsb@foxmail.com`**
 
 The publisher will respond within a reasonable period.
 
